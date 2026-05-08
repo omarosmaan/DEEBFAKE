@@ -1,0 +1,1619 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>لا تُصدّق كل ما تراه — التزييف العميق</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&family=Tajawal:wght@400;500;700;900&display=swap" rel="stylesheet" />
+
+<script type="application/json" id="speaker-notes">
+[
+  "افتتح بهدوء، اطلب من الحضور صمتاً قصيراً، ثم اقرأ العنوان. قل: اليوم رح نسأل سؤال بسيط: شو الفرق بين الحقيقي والمزيّف لما يصير ثواني تصنع شي ما حدا يقدر يميّزه؟",
+  "اعرض الصورتين على الجمهور بدون تعليق. خليهم يحزروا بالأيدي: مين شايف الصورة اليمين حقيقية؟ مين الشمال؟ خد ثانيتين قبل ما تكشف.",
+  "اكشف بهدوء: الإثنتين مولّدتين بالذكاء الاصطناعي. ولا واحدة فيهن إلتقطت بكاميرا. هذا اللي رح نحكي عنو اليوم.",
+  "اعرض الأجندة بسرعة. قل: في خمس محطات، رح نمشي فيهن سوا، وكل محطة فيها أمثلة حقيقية وأدوات تقدر تستخدمها بعد المحاضرة مباشرة.",
+  "ابدأ القصة من 2014: شي اسمو GAN ظهر، وغيّر اللعبة. عشر سنين بس، وصرنا هون. هذا ليس خيال علمي، هذا واقع.",
+  "اشرح ببساطة: الذكاء التوليدي هو نموذج بيتدرّب على ملايين الصور أو الأصوات، وبيتعلّم يصنع نسخ جديدة بنفس النمط. النموذج ما بينسخ، بيتعلّم 'الأسلوب' وبيوّلد جديد.",
+  "أكّد على وتيرة التطور: ٢٠١٧ صور بشر مزيّفة بدائية. ٢٠٢٢ Midjourney. ٢٠٢٤ Sora. كل سنة بتقفز قفزة. السؤال مش 'هل رح تتطوّر' بل 'كيف رح نواكبها'.",
+  "اعرض أسماء الأدوات اللي صار أي حدا يقدر يستخدمها مجاناً أو بأقل من ٢٠ دولار شهرياً. التقنية هاي ما بقيت حكر على شركات كبيرة.",
+  "ركّز على نقطة الصوت: ٣ ثواني من فيديو على إنستغرام كافيين. هذا يعني إنو أي حدا منشور صوتو على الإنترنت، صوتو ممكن ينستنسخ. وهنا بتبدأ الخطورة الحقيقية.",
+  "اعرض Sora و Veo. اشرح: الفيديو كان آخر حصن، لأنو معقّد. صار ينكسر. خلال سنتين رح يصير من المستحيل تميّز فيديو حقيقي عن مزيّف بدون أدوات تقنية.",
+  "قسم جديد: شو هو الديب فيك بالضبط؟ تعريف بسيط، بدون مصطلحات.",
+  "التعريف: محتوى (صورة، صوت، فيديو) تم تعديله أو إنشاؤه بالكامل باستخدام الذكاء الاصطناعي ليبدو حقيقياً. الكلمة الأساسية: 'ليبدو'.",
+  "اشرح GAN بشكل بسيط جداً: شبكتين، وحدة 'مزوّر' وواحدة 'محقّق شرطة'، بيتنافسوا. كل ما المحقّق يكشف، المزوّر يتعلّم ويحسّن. النتيجة بعد ملايين الجولات: تزييف ما يقدر أحد يكشفو.",
+  "أنواع التزييف: تبديل الوجه (Face Swap)، مزامنة الشفاه (Lip Sync)، استنساخ الصوت (Voice Cloning)، وأخيراً التوليد الكامل (Full Generation).",
+  "هون الصدمة: كل هاد متاح اليوم بضغطة زر. أدوات مجانية. أي طالب يقدر يستخدمها. هذا يعني إنو الفلتر الوحيد بين الحقيقة والكذب صار: عقلك أنت.",
+  "قسم جديد: حالات حقيقية صدمت العالم. خليهم ينتبهوا، الأمثلة الجاية مش نظرية.",
+  "اعرض حالة أوباما من 2018 (BuzzFeed و جوردان بيل) — كان أول جرس إنذار. ثم زيلينسكي 2022 — 'استسلموا' فيديو مزيّف انتشر بساعات. ثم البابا فرانسيس بالجاكيت الأبيض 2023 — صدّقها الملايين.",
+  "حالات تجارية: توم هانكس حذّر إنو إعلان فيه صوته وصورته وهو ما عمل أي إعلان. سكارليت جوهانسون مع OpenAI. تايلور سويفت صور مزيفة منتشرة بالملايين.",
+  "حالات عربية موثّقة: محمد رمضان كان موضوع لتزييفات عديدة على مواقع التواصل. سياسيون لبنانيون ومصريون ظهرت لهم تسجيلات صوتية مفبركة. مهم: قبل ما تذكر اسم بمحاضرتك، تحقّق بنفسك من المصدر الأصلي.",
+  "حالات الشخصيات الدينية: ظهرت مقاطع بأصوات لمشايخ معروفين (الشعراوي، محمد حسان وغيرهم) وهي مولّدة بالكامل، يقولون فيها كلام لم يقلوه. هذا الأخطر، لأنو بيوصل لجمهور بثق ولا يتحقّق.",
+  "قسم جديد: الجانب العملي اللي يهم الطلاب — الاحتيال عبر شام كاش والهندسة الاجتماعية.",
+  "تعريف الهندسة الاجتماعية: اختراق الإنسان، مش الجهاز. المحتال ما بيكسر باسوورد، بيقنعك إنت إنك تعطيهلو. وهاد أخطر بكتير.",
+  "كيف يعمل محتالو شام كاش: حساب وهمي بصورة 'موظف'، رسالة بتقول 'في عرض/مشكلة/تحويل خاطئ'، طلب رمز التحقق أو كلمة المرور 'للتأكد'. خلال دقائق، الحساب راح.",
+  "علامات الإنذار الحمراء: استعجال شديد، طلب رمز، رابط مختصر غريب، حساب جديد بدون تاريخ، عرض 'ما يصدّق'. لو شفت واحدة، توقّف. لو شفت اثنتين، اقفل الشاشة.",
+  "قسم جديد: شو الحل؟ كيف نتحقّق؟ هذا أهم جزء بالمحاضرة.",
+  "القاعدة الذهبية: لا تثق، تحقّق. كل معلومة، حتى لو إجتك من صديق، حتى لو شكلها رسمية — روح ع المصدر الرسمي بنفسك. هاي الخطوة الوحيدة اللي بتحميك.",
+  "البحث العكسي عن الصور: Google Lens، TinEye، Yandex. ارفع الصورة، شوف وين ظهرت قبل، ومتى. لو صورة 'حصرية' لقيتها بمواقع من سنوات، فهي مش جديدة، وغالباً بسياق مختلف.",
+  "أدوات كشف التزييف: Deepware Scanner، Hive Moderation، Sensity AI، Intel FakeCatcher. ما واحدة منهن مثالية، بس كلهن سوا بيعطوك مؤشر قوي.",
+  "تحقق من المصدر: الحساب موثّق؟ عمرو كم؟ كم متابع؟ بينشر شو عادةً؟ الموقع الرسمي للجهة شو بيقول؟ خمس دقائق بحث بتوفّر عليك ندم سنين.",
+  "الخمس قواعد الذهبية: ١) لا تشارك قبل ما تتحقّق. ٢) شك بكل شي مستعجل. ٣) المصدر الرسمي فقط. ٤) ابحث بالصورة عكسياً. ٥) لو محتار، اسأل مختص أو لا تشارك.",
+  "اختم بسؤال للجمهور: شو رح تعمل أول شي لما ترجعوا اليوم على بيوتكم؟ خليهم يفكروا. التغيير بيبدأ بقرار صغير.",
+  "شكر، أسئلة، ومعلومات للتواصل. خد وقتك بالأسئلة، الجمهور دايماً عندو حالات شخصية بدها نقاش."
+]
+</script>
+
+<style>
+  :root {
+    /* Tech palette */
+    --bg-deep: #05081a;
+    --bg-navy: #0a0e27;
+    --bg-card: #0f1538;
+    --line: rgba(120, 160, 255, 0.12);
+    --line-strong: rgba(120, 160, 255, 0.28);
+
+    --fg: #f0f4ff;
+    --fg-2: #b8c5e8;
+    --fg-3: #6b7aa8;
+
+    --cyan: #00d4ff;
+    --cyan-glow: rgba(0, 212, 255, 0.35);
+    --purple: #7c3aed;
+    --purple-glow: rgba(124, 58, 237, 0.35);
+    --warn: #ff3b6b;
+    --ok: #10e0a0;
+
+    --display: 'IBM Plex Sans Arabic', 'Tajawal', system-ui, sans-serif;
+    --body: 'Tajawal', 'IBM Plex Sans Arabic', system-ui, sans-serif;
+    --mono: 'IBM Plex Mono', ui-monospace, monospace;
+  }
+
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #000;
+    font-family: var(--body);
+    color: var(--fg);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  deck-stage section {
+    width: 1920px;
+    height: 1080px;
+    position: relative;
+    background: var(--bg-navy);
+    color: var(--fg);
+    overflow: hidden;
+    font-family: var(--body);
+    text-align: right;
+    direction: rtl;
+  }
+
+  /* Subtle grid background applied to most slides */
+  deck-stage section::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background-image:
+      linear-gradient(var(--line) 1px, transparent 1px),
+      linear-gradient(90deg, var(--line) 1px, transparent 1px);
+    background-size: 80px 80px;
+    pointer-events: none;
+    z-index: 0;
+  }
+
+  /* Slide chrome: footer with talk title + page mark */
+  .chrome {
+    position: absolute;
+    inset: auto 80px 56px 80px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 5;
+    font-family: var(--mono);
+    font-size: 22px;
+    color: var(--fg-3);
+    letter-spacing: 0.04em;
+  }
+  .chrome .brand { color: var(--fg-2); display: flex; align-items: center; gap: 14px; }
+  .chrome .brand .dot {
+    width: 10px; height: 10px; border-radius: 50%;
+    background: var(--cyan);
+    box-shadow: 0 0 16px var(--cyan-glow);
+  }
+
+  .stage-pad {
+    position: absolute;
+    inset: 0;
+    padding: 110px 120px 140px 120px;
+    z-index: 2;
+  }
+
+  /* Eyebrow / kicker */
+  .kicker {
+    font-family: var(--mono);
+    font-size: 24px;
+    font-weight: 500;
+    letter-spacing: 0.18em;
+    color: var(--cyan);
+    text-transform: uppercase;
+    margin-bottom: 32px;
+    direction: ltr;
+    text-align: right;
+  }
+  .kicker.purple { color: #b794f6; }
+  .kicker.warn { color: var(--warn); }
+
+  /* Display sizes */
+  h1.display, h1.title {
+    font-family: var(--display);
+    font-weight: 700;
+    line-height: 1.05;
+    letter-spacing: -0.01em;
+    margin: 0;
+  }
+  h1.display { font-size: 168px; }
+  h1.title { font-size: 132px; }
+  h1.section-title { font-size: 200px; font-family: var(--display); font-weight: 900; line-height: 0.95; margin: 0; }
+
+  h2.head {
+    font-family: var(--display);
+    font-weight: 700;
+    font-size: 96px;
+    line-height: 1.1;
+    margin: 0 0 32px 0;
+  }
+
+  h3.sub {
+    font-family: var(--display);
+    font-weight: 500;
+    font-size: 56px;
+    line-height: 1.25;
+    color: var(--fg-2);
+    margin: 0 0 24px 0;
+  }
+
+  p.body, .body {
+    font-family: var(--body);
+    font-weight: 400;
+    font-size: 38px;
+    line-height: 1.55;
+    color: var(--fg-2);
+    max-width: 1500px;
+    text-wrap: pretty;
+  }
+
+  p.lead { font-size: 48px; line-height: 1.45; color: var(--fg); max-width: 1500px; }
+
+  .accent { color: var(--cyan); }
+  .accent-purple { color: #c4b5fd; }
+  .warn { color: var(--warn); }
+  .muted { color: var(--fg-3); }
+
+  /* Glow text */
+  .glow { text-shadow: 0 0 60px var(--cyan-glow); }
+  .glow-purple { text-shadow: 0 0 60px var(--purple-glow); }
+
+  /* Numbered tag */
+  .num-tag {
+    font-family: var(--mono);
+    font-size: 22px;
+    color: var(--fg-3);
+    letter-spacing: 0.1em;
+  }
+
+  /* Card */
+  .card {
+    background: linear-gradient(180deg, rgba(120,160,255,0.04), rgba(120,160,255,0.01));
+    border: 1px solid var(--line-strong);
+    border-radius: 16px;
+    padding: 36px 40px;
+  }
+
+  /* Buttons / chips */
+  .chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    background: rgba(0,212,255,0.08);
+    border: 1px solid rgba(0,212,255,0.35);
+    color: var(--cyan);
+    padding: 14px 24px;
+    border-radius: 999px;
+    font-family: var(--mono);
+    font-size: 22px;
+    letter-spacing: 0.04em;
+  }
+
+  .chip.purple { background: rgba(124,58,237,0.12); border-color: rgba(167,139,250,0.45); color: #c4b5fd; }
+  .chip.warn { background: rgba(255,59,107,0.10); border-color: rgba(255,59,107,0.45); color: #ff7a98; }
+
+  /* Two-column */
+  .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: stretch; }
+  .grid-3 { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 36px; }
+  .grid-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; }
+
+  /* Slide-specific helpers */
+  .vh-center { display: flex; flex-direction: column; justify-content: center; height: 100%; }
+  .v-bottom { display: flex; flex-direction: column; justify-content: flex-end; height: 100%; }
+
+  /* Hero scan-line decoration */
+  .scanlines {
+    position: absolute;
+    inset: 0;
+    background:
+      repeating-linear-gradient(
+        180deg,
+        rgba(255,255,255,0.0) 0px,
+        rgba(255,255,255,0.0) 3px,
+        rgba(0,212,255,0.03) 3px,
+        rgba(0,212,255,0.03) 4px
+      );
+    pointer-events: none;
+    z-index: 1;
+  }
+
+  /* Glow blob */
+  .blob {
+    position: absolute;
+    border-radius: 50%;
+    filter: blur(140px);
+    opacity: 0.55;
+    pointer-events: none;
+  }
+  .blob.cyan  { background: var(--cyan); }
+  .blob.purple { background: var(--purple); }
+
+  /* Comparison frame */
+  .compare {
+    border: 1px solid var(--line-strong);
+    border-radius: 18px;
+    overflow: hidden;
+    aspect-ratio: 4/5;
+    position: relative;
+    background: var(--bg-card);
+  }
+  .compare image-slot { width: 100%; height: 100%; display: block; }
+  .compare .badge {
+    position: absolute; top: 22px; right: 22px; z-index: 2;
+    font-family: var(--mono); font-size: 22px;
+    background: rgba(0,0,0,0.6); border: 1px solid var(--line-strong);
+    padding: 10px 18px; border-radius: 999px;
+    backdrop-filter: blur(6px);
+  }
+
+  /* Big stat */
+  .stat-num {
+    font-family: var(--display);
+    font-weight: 900;
+    font-size: 320px;
+    line-height: 0.9;
+    letter-spacing: -0.03em;
+    background: linear-gradient(180deg, var(--cyan), #6090ff);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    text-shadow: 0 0 80px var(--cyan-glow);
+  }
+
+  /* Code-like timeline row */
+  .ts-row {
+    display: grid;
+    grid-template-columns: 200px 1fr;
+    gap: 40px;
+    padding: 24px 0;
+    border-bottom: 1px solid var(--line);
+    align-items: baseline;
+  }
+  .ts-row:last-child { border-bottom: none; }
+  .ts-year {
+    font-family: var(--mono);
+    font-size: 44px;
+    font-weight: 600;
+    color: var(--cyan);
+    direction: ltr;
+    text-align: left;
+  }
+  .ts-event { font-size: 36px; color: var(--fg); font-weight: 500; }
+  .ts-event small { display: block; color: var(--fg-3); font-size: 26px; margin-top: 6px; font-weight: 400; }
+
+  /* Pillar item with rule number */
+  .pillar {
+    border-top: 1px solid var(--line-strong);
+    padding: 32px 0 28px;
+    display: grid;
+    grid-template-columns: 100px 1fr;
+    gap: 32px;
+    align-items: start;
+  }
+  .pillar:last-child { border-bottom: 1px solid var(--line-strong); }
+  .pillar .n {
+    font-family: var(--mono);
+    font-size: 56px;
+    color: var(--cyan);
+    font-weight: 500;
+    direction: ltr;
+    text-align: left;
+  }
+  .pillar h4 { font-family: var(--display); font-size: 44px; margin: 0 0 8px; font-weight: 600; }
+  .pillar p { font-size: 28px; color: var(--fg-2); margin: 0; line-height: 1.5; }
+
+  /* Tools card */
+  .tool {
+    border: 1px solid var(--line-strong);
+    border-radius: 14px;
+    padding: 28px 30px;
+    background: rgba(15, 21, 56, 0.5);
+  }
+  .tool .url {
+    font-family: var(--mono);
+    color: var(--cyan);
+    font-size: 22px;
+    direction: ltr;
+    text-align: left;
+    margin-top: 12px;
+    word-break: break-all;
+  }
+  .tool h5 { font-size: 32px; margin: 0 0 6px; font-weight: 600; }
+  .tool p { font-size: 22px; color: var(--fg-2); margin: 0; line-height: 1.45; }
+
+  /* Red flag list */
+  .flag {
+    border-right: 4px solid var(--warn);
+    padding: 14px 24px 14px 0;
+    margin-bottom: 18px;
+    font-size: 32px;
+    line-height: 1.4;
+  }
+
+  /* Big quote */
+  .bigq {
+    font-family: var(--display);
+    font-weight: 700;
+    font-size: 132px;
+    line-height: 1.05;
+    letter-spacing: -0.02em;
+  }
+
+  /* Section divider full-bleed */
+  .section-bleed {
+    position: absolute; inset: 0;
+    display: flex; flex-direction: column; justify-content: center;
+    padding: 0 120px; z-index: 2;
+  }
+  .section-bleed .num-mark {
+    font-family: var(--mono);
+    font-size: 80px;
+    color: var(--cyan);
+    margin-bottom: 24px;
+    direction: ltr; text-align: right;
+    opacity: 0.8;
+  }
+
+  /* small note box */
+  .note {
+    font-family: var(--mono);
+    font-size: 20px;
+    color: var(--fg-3);
+    border: 1px dashed var(--line-strong);
+    padding: 14px 20px;
+    border-radius: 8px;
+    direction: rtl;
+    margin-top: 28px;
+    max-width: 900px;
+    line-height: 1.55;
+  }
+
+  /* List bullets */
+  ul.tech-list { list-style: none; padding: 0; margin: 0; }
+  ul.tech-list li {
+    font-size: 36px;
+    padding: 18px 0;
+    border-bottom: 1px solid var(--line);
+    display: flex; align-items: center; gap: 24px;
+    color: var(--fg);
+  }
+  ul.tech-list li::before {
+    content: '◆';
+    color: var(--cyan);
+    font-size: 18px;
+  }
+  ul.tech-list li:last-child { border-bottom: none; }
+
+  /* Vs splitter */
+  .vs {
+    position: absolute;
+    left: 50%; top: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 5;
+    width: 130px; height: 130px;
+    background: var(--bg-deep);
+    border: 1px solid var(--line-strong);
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    font-family: var(--mono);
+    font-weight: 600;
+    font-size: 38px;
+    color: var(--cyan);
+    box-shadow: 0 0 60px var(--cyan-glow);
+  }
+
+  /* Title slide special */
+  .title-slide {
+    background: var(--bg-deep);
+  }
+  .title-slide::before {
+    background-image:
+      linear-gradient(rgba(120, 160, 255, 0.06) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(120, 160, 255, 0.06) 1px, transparent 1px);
+    background-size: 120px 120px;
+  }
+
+  /* Strikethrough warning text */
+  .glitch-line {
+    position: relative;
+    display: inline-block;
+  }
+  .glitch-line::after {
+    content: '';
+    position: absolute;
+    left: -8px; right: -8px;
+    top: 50%;
+    height: 6px;
+    background: var(--warn);
+    transform: translateY(-50%) skewY(-1deg);
+    box-shadow: 0 0 24px rgba(255,59,107,0.5);
+  }
+
+  /* Five rules slide */
+  .rules-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 24px; }
+  .rule {
+    border: 1px solid var(--line-strong);
+    border-radius: 14px;
+    padding: 32px 24px;
+    background: linear-gradient(180deg, rgba(0,212,255,0.06), rgba(0,212,255,0.0));
+    height: 100%;
+  }
+  .rule .rn {
+    font-family: var(--mono);
+    color: var(--cyan);
+    font-size: 24px;
+    direction: ltr; text-align: left;
+    margin-bottom: 18px;
+  }
+  .rule h6 {
+    font-family: var(--display);
+    font-size: 36px;
+    font-weight: 600;
+    margin: 0 0 10px;
+    line-height: 1.15;
+  }
+  .rule p { font-size: 22px; color: var(--fg-2); margin: 0; line-height: 1.45; }
+
+  /* Image drop label inside compare */
+  .compare-label {
+    position: absolute;
+    bottom: 20px; right: 22px; z-index: 2;
+    font-family: var(--mono);
+    font-size: 22px;
+    background: rgba(0,0,0,0.65);
+    padding: 8px 16px; border-radius: 8px;
+    backdrop-filter: blur(6px);
+  }
+
+  /* Blinking cursor */
+  .cursor {
+    display: inline-block;
+    width: 4px;
+    height: 1em;
+    background: var(--cyan);
+    margin-right: 8px;
+    vertical-align: middle;
+    animation: blink 1s step-end infinite;
+  }
+  @keyframes blink { 50% { opacity: 0; } }
+
+  /* Section number circle */
+  .sec-circle {
+    width: 220px; height: 220px;
+    border: 2px solid var(--cyan);
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    font-family: var(--mono);
+    font-size: 80px;
+    color: var(--cyan);
+    direction: ltr;
+    box-shadow: 0 0 60px var(--cyan-glow), inset 0 0 40px rgba(0,212,255,0.1);
+    margin-bottom: 56px;
+  }
+</style>
+</head>
+<body>
+
+<deck-stage>
+
+<!-- ============================================ SLIDE 01 — TITLE ============================================ -->
+<section data-screen-label="01 العنوان" class="title-slide">
+  <div class="blob cyan" style="width: 600px; height: 600px; top: -200px; right: -150px;"></div>
+  <div class="blob purple" style="width: 700px; height: 700px; bottom: -300px; left: -200px;"></div>
+  <div class="scanlines"></div>
+
+  <div class="stage-pad vh-center">
+    <div class="kicker">// محاضرة جامعية &nbsp;&nbsp; · &nbsp;&nbsp; ٢٠٢٦</div>
+    <h1 class="display glow">
+      لا تُصدّق <br/>
+      <span class="accent">كل ما تراه.</span>
+    </h1>
+    <h3 class="sub" style="margin-top: 56px; max-width: 1400px;">
+      الأمن الرقمي في عصر التزييف العميق
+    </h3>
+    <div style="margin-top: 80px; display: flex; gap: 16px; align-items: center;">
+      <span class="chip">DEEPFAKE · AI · DIGITAL SAFETY</span>
+      <span class="chip purple">٤٥ — ٦٠ دقيقة</span>
+    </div>
+  </div>
+
+  <div class="chrome">
+    <div class="brand"><span class="dot"></span><span>لا تُصدّق كل ما تراه</span></div>
+    <div>01 / 32</div>
+  </div>
+</section>
+
+
+<!-- ============================================ SLIDE 02 — HOOK: WHICH IS REAL ============================================ -->
+<section data-screen-label="02 السؤال — أيهما حقيقي">
+  <div class="stage-pad">
+    <div class="kicker">// لنبدأ باختبار</div>
+    <h2 class="head">أيّهما <span class="accent">حقيقية</span>؟</h2>
+    <p class="body" style="margin-bottom: 60px;">
+      انظر للصورتين بعناية. خذ عشر ثوانٍ. ارفع يدك إن كنت متأكداً.
+    </p>
+
+    <div class="grid-2" style="height: 540px; max-width: 1500px; margin: 0 auto;">
+      <div class="compare">
+        <div class="badge">A</div>
+        <image-slot id="hook-a" placeholder="ضع هنا صورة وجه (حقيقية أو AI)" shape="rect"></image-slot>
+        <div class="compare-label">صورة A</div>
+      </div>
+      <div class="compare">
+        <div class="badge">B</div>
+        <image-slot id="hook-b" placeholder="ضع هنا صورة وجه ثانية" shape="rect"></image-slot>
+        <div class="compare-label">صورة B</div>
+      </div>
+    </div>
+    <p class="note">💡 نصيحة للمحاضر: استخدم صورتين من thispersondoesnotexist.com مقابل صورتين حقيقيتين، أو استبدلهما بصور تختارها قبل المحاضرة.</p>
+  </div>
+
+  <div class="chrome">
+    <div class="brand"><span class="dot"></span><span>الافتتاحية</span></div>
+    <div>02 / 32</div>
+  </div>
+</section>
+
+
+<!-- ============================================ SLIDE 03 — REVEAL ============================================ -->
+<section data-screen-label="03 الكشف — كلتاهما مزيفة">
+  <div class="blob cyan" style="width: 800px; height: 800px; top: -300px; left: -200px; opacity: 0.25;"></div>
+  <div class="stage-pad vh-center" style="text-align: center; align-items: center;">
+    <div class="kicker warn" style="text-align: center;">// الإجابة</div>
+    <h1 class="display glow" style="text-align: center;">
+      <span class="warn">كلتاهما</span><br/>
+      مُصطنعة بالكامل.
+    </h1>
+    <p class="lead" style="text-align: center; margin-top: 56px; max-width: 1300px;">
+      لم يلتقط أحدٌ أيّ صورةٍ منهما. لا يوجد إنسان حقيقي خلفهما.
+      كلّ بكسل وُلِد من خوارزمية.
+    </p>
+  </div>
+
+  <div class="chrome">
+    <div class="brand"><span class="dot"></span><span>الافتتاحية</span></div>
+    <div>03 / 32</div>
+  </div>
+</section>
+
+
+<!-- ============================================ SLIDE 04 — AGENDA ============================================ -->
+<section data-screen-label="04 الأجندة">
+  <div class="stage-pad">
+    <div class="kicker">// خارطة الطريق</div>
+    <h2 class="head">في رحلة اليوم</h2>
+
+    <div style="margin-top: 60px; max-width: 1500px;">
+      <div class="pillar">
+        <div class="n">01</div>
+        <div>
+          <h4>ثورة الذكاء الاصطناعي التوليدي</h4>
+          <p>كيف تطوّرت التقنية في عشر سنوات وأين وصلنا اليوم.</p>
+        </div>
+      </div>
+      <div class="pillar">
+        <div class="n">02</div>
+        <div>
+          <h4>ما هو التزييف العميق وكيف يُصنع</h4>
+          <p>تشريح مبسّط للتقنية، وأنواعها الأربعة الأساسية.</p>
+        </div>
+      </div>
+      <div class="pillar">
+        <div class="n">03</div>
+        <div>
+          <h4>حالات حقيقية صدمت العالم والمنطقة</h4>
+          <p>من أوباما وزيلينسكي إلى شخصيات عربية مشهورة.</p>
+        </div>
+      </div>
+      <div class="pillar">
+        <div class="n">04</div>
+        <div>
+          <h4>احتيالات شام كاش والهندسة الاجتماعية</h4>
+          <p>كيف يخترقك المحتالون من غير ما يلمسوا جهازك.</p>
+        </div>
+      </div>
+      <div class="pillar">
+        <div class="n">05</div>
+        <div>
+          <h4>كيف تتحقّق وتحمي نفسك</h4>
+          <p>أدوات، مواقع، وقواعد عملية تستخدمها بعد المحاضرة مباشرة.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="chrome">
+    <div class="brand"><span class="dot"></span><span>الأجندة</span></div>
+    <div>04 / 32</div>
+  </div>
+</section>
+
+
+<!-- ============================================ SLIDE 05 — SECTION 1: AI EVOLUTION ============================================ -->
+<section data-screen-label="05 قسم — ثورة الذكاء الاصطناعي">
+  <div class="blob cyan" style="width: 700px; height: 700px; top: 50%; right: -200px; transform: translateY(-50%); opacity: 0.4;"></div>
+  <div class="section-bleed">
+    <div class="num-mark">// 01</div>
+    <h1 class="section-title">
+      ثورة الذكاء<br/>
+      <span class="accent glow">الاصطناعي.</span>
+    </h1>
+    <p class="lead muted" style="margin-top: 40px;">عشر سنوات غيّرت كل ما نعرفه عن الحقيقة الرقمية.</p>
+  </div>
+
+  <div class="chrome">
+    <div class="brand"><span class="dot"></span><span>القسم الأول</span></div>
+    <div>05 / 32</div>
+  </div>
+</section>
+
+
+<!-- ============================================ SLIDE 06 — TIMELINE ============================================ -->
+<section data-screen-label="06 خط زمني للتطور">
+  <div class="stage-pad">
+    <div class="kicker">// خط زمني</div>
+    <h2 class="head">عشر سنوات، عالم مختلف</h2>
+
+    <div style="max-width: 1400px; margin-top: 40px;">
+      <div class="ts-row">
+        <div class="ts-year">2014</div>
+        <div class="ts-event">ولادة الـ GAN — الشبكات التوليدية التنافسية
+          <small>أوّل بنية قادرة على تزييف الصور بشكل مقنع.</small>
+        </div>
+      </div>
+      <div class="ts-row">
+        <div class="ts-year">2017</div>
+        <div class="ts-event">ظهور كلمة «Deepfake» على Reddit
+          <small>الفيديو المزيّف ينتقل من المخابر إلى أيدي العامة.</small>
+        </div>
+      </div>
+      <div class="ts-row">
+        <div class="ts-year">2022</div>
+        <div class="ts-event">Midjourney و DALL·E — صور بجملة واحدة
+          <small>أيّ شخص يكتب جملة، فيحصل على صورة احترافية.</small>
+        </div>
+      </div>
+      <div class="ts-row">
+        <div class="ts-year">2023</div>
+        <div class="ts-event">ElevenLabs — استنساخ الصوت من ٣ ثوانٍ
+          <small>مقطع قصير يكفي لاستنساخ صوتك بدقّة مذهلة.</small>
+        </div>
+      </div>
+      <div class="ts-row">
+        <div class="ts-year">2024</div>
+        <div class="ts-event">Sora و Veo — فيديو سينمائيّ بجملة
+          <small>الحصن الأخير سقط: فيديو مولّد بالكامل، عالي الدقة.</small>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="chrome">
+    <div class="brand"><span class="dot"></span><span>القسم الأول</span></div>
+    <div>06 / 32</div>
+  </div>
+</section>
+
+
+<!-- ============================================ SLIDE 07 — WHAT IS GENERATIVE AI ============================================ -->
+<section data-screen-label="07 ما هو الذكاء التوليدي">
+  <div class="stage-pad">
+    <div class="kicker">// تعريف</div>
+    <h2 class="head">الذكاء <span class="accent">التوليدي</span>؟</h2>
+
+    <div class="grid-2" style="margin-top: 40px; align-items: start;">
+      <div>
+        <p class="lead">
+          نموذج رياضيّ يتدرّب على ملايين الأمثلة (صور، أصوات، نصوص)،
+          فيتعلّم <span class="accent">«النمط»</span>،
+          ثم يولّد محتوى جديداً بنفس الأسلوب.
+        </p>
+        <p class="body" style="margin-top: 32px;">
+          هو لا ينسخ. هو يفهم بنية الوجوه، الضوء، النبرة الصوتية،
+          ثم يخلق مزيجاً جديداً لم يره العالم من قبل.
+        </p>
+      </div>
+      <div class="card">
+        <div class="num-tag" style="margin-bottom: 18px;">// مثال</div>
+        <h3 style="font-family: var(--display); font-size: 44px; margin: 0 0 16px; font-weight: 600;">"اكتب صورة"</h3>
+        <p style="font-family: var(--mono); color: var(--cyan); font-size: 26px; line-height: 1.6; direction: ltr; text-align: left; background: rgba(0,0,0,0.3); padding: 18px 22px; border-radius: 10px;">
+          a young arab student<br/>
+          studying at night,<br/>
+          cinematic lighting<br/>
+          --ar 16:9
+        </p>
+        <p class="body" style="font-size: 28px; margin-top: 24px;">
+          ← هذه الجملة تكفي لإنتاج صورة احترافية تبدو ملتقطة بكاميرا حقيقية.
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <div class="chrome">
+    <div class="brand"><span class="dot"></span><span>القسم الأول</span></div>
+    <div>07 / 32</div>
+  </div>
+</section>
+
+
+<!-- ============================================ SLIDE 08 — VOICE CLONING STAT ============================================ -->
+<section data-screen-label="08 إحصائية — استنساخ الصوت">
+  <div class="blob purple" style="width: 700px; height: 700px; top: -100px; left: -200px; opacity: 0.4;"></div>
+
+  <div class="stage-pad vh-center">
+    <div class="kicker purple">// استنساخ الصوت</div>
+    <div style="display: flex; align-items: baseline; gap: 40px;">
+      <div class="stat-num">٣</div>
+      <div>
+        <h2 class="head" style="font-size: 80px; margin: 0;">ثوانٍ</h2>
+        <p class="body muted" style="font-size: 32px; margin-top: 8px;">SECONDS · فقط</p>
+      </div>
+    </div>
+    <p class="lead" style="margin-top: 60px; max-width: 1500px;">
+      هذا هو كل ما تحتاجه أداةٌ مثل <span class="accent">ElevenLabs</span>
+      لاستنساخ صوتك. ثلاث ثوانٍ من فيديوهاتك على إنستغرام أو تيك توك،
+      وصوتك أصبح ملكاً لأيّ شخص.
+    </p>
+  </div>
+
+  <div class="chrome">
+    <div class="brand"><span class="dot"></span><span>القسم الأول</span></div>
+    <div>08 / 32</div>
+  </div>
+</section>
+
+
+<!-- ============================================ SLIDE 09 — TOOLS AVAILABLE ============================================ -->
+<section data-screen-label="09 أدوات صار يستخدمها أي حدا">
+  <div class="stage-pad">
+    <div class="kicker">// انتشار التقنية</div>
+    <h2 class="head">في يد <span class="accent">الجميع</span> الآن.</h2>
+    <p class="body" style="margin-bottom: 50px; max-width: 1500px;">
+      لم تعد التقنية حكراً على المخابر. كلّ هذه الأدوات متاحة اليوم — بعضها مجاناً، وبعضها بأقل من ٢٠$ شهرياً.
+    </p>
+
+    <div class="grid-4">
+      <div class="tool">
+        <h5>Midjourney</h5>
+        <p>توليد صور احترافية من نص.</p>
+        <div class="url">midjourney.com</div>
+      </div>
+      <div class="tool">
+        <h5>ElevenLabs</h5>
+        <p>استنساخ الأصوات وقراءة النص.</p>
+        <div class="url">elevenlabs.io</div>
+      </div>
+      <div class="tool">
+        <h5>Runway / Sora</h5>
+        <p>توليد فيديو من نص أو صورة.</p>
+        <div class="url">runwayml.com</div>
+      </div>
+      <div class="tool">
+        <h5>HeyGen</h5>
+        <p>أفاتار يتكلّم بصوتك بأي لغة.</p>
+        <div class="url">heygen.com</div>
+      </div>
+      <div class="tool">
+        <h5>DeepFaceLab</h5>
+        <p>تبديل الوجوه مفتوح المصدر.</p>
+        <div class="url">github.com/iperov/DeepFaceLab</div>
+      </div>
+      <div class="tool">
+        <h5>D-ID</h5>
+        <p>تحريك صورة ثابتة لتتكلّم.</p>
+        <div class="url">d-id.com</div>
+      </div>
+      <div class="tool">
+        <h5>Suno</h5>
+        <p>توليد أغانٍ كاملة بصوت أيّ مطرب.</p>
+        <div class="url">suno.com</div>
+      </div>
+      <div class="tool">
+        <h5>Stable Diffusion</h5>
+        <p>صور مفتوحة المصدر، تشتغل على لابتوب عاديّ.</p>
+        <div class="url">stability.ai</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="chrome">
+    <div class="brand"><span class="dot"></span><span>القسم الأول</span></div>
+    <div>09 / 32</div>
+  </div>
+</section>
+
+
+<!-- ============================================ SLIDE 10 — TRANSITION QUOTE ============================================ -->
+<section data-screen-label="10 نقلة — السؤال الكبير">
+  <div class="stage-pad vh-center">
+    <p class="bigq">
+      «إذا كان أيّ شيءٍ <br/>
+      <span class="warn">يمكن تزييفه</span>،<br/>
+      فكيف نعرف <br/>
+      <span class="accent glow">ما هو حقيقيّ</span>؟»
+    </p>
+    <p class="body" style="margin-top: 80px; max-width: 1300px;">
+      هذا هو السؤال الذي يحدّد العقد القادم من حياتنا الرقمية.
+    </p>
+  </div>
+
+  <div class="chrome">
+    <div class="brand"><span class="dot"></span><span>نقطة تأمّل</span></div>
+    <div>10 / 32</div>
+  </div>
+</section>
+
+
+<!-- ============================================ SLIDE 11 — SECTION 2: WHAT IS DEEPFAKE ============================================ -->
+<section data-screen-label="11 قسم — ما هو الديب فيك">
+  <div class="blob purple" style="width: 700px; height: 700px; top: 50%; left: -200px; transform: translateY(-50%); opacity: 0.45;"></div>
+  <div class="section-bleed">
+    <div class="num-mark">// 02</div>
+    <h1 class="section-title">
+      ما هو<br/>
+      <span class="accent glow">التزييف العميق</span>؟
+    </h1>
+    <p class="lead muted" style="margin-top: 40px;">تشريح مبسّط، بدون مصطلحات.</p>
+  </div>
+
+  <div class="chrome">
+    <div class="brand"><span class="dot"></span><span>القسم الثاني</span></div>
+    <div>11 / 32</div>
+  </div>
+</section>
+
+
+<!-- ============================================ SLIDE 12 — DEFINITION ============================================ -->
+<section data-screen-label="12 تعريف الديب فيك">
+  <div class="stage-pad">
+    <div class="kicker">// تعريف</div>
+    <h2 class="head">التزييف العميق هو…</h2>
+
+    <p class="lead" style="font-size: 64px; line-height: 1.35; max-width: 1700px; margin-top: 40px;">
+      محتوى — صورة، صوت، أو فيديو —
+      تمّ <span class="accent">إنشاؤه أو تعديله</span> باستخدام الذكاء الاصطناعي
+      ليبدو <span class="accent">حقيقياً</span>،
+      رغم أنّه <span class="warn">ليس كذلك</span>.
+    </p>
+
+    <div class="card" style="margin-top: 80px; max-width: 1500px;">
+      <div class="num-tag" style="margin-bottom: 12px;">// الكلمة المفتاحية</div>
+      <h3 style="font-family: var(--display); font-size: 56px; margin: 0; font-weight: 700;">
+        «<span class="accent">ليبدو</span>».
+      </h3>
+      <p class="body" style="margin-top: 16px;">
+        التزييف العميق لا يحاول أن يكون حقيقياً — يحاول فقط أن يبدو كذلك بما يكفي لخداعك أنت.
+      </p>
+    </div>
+  </div>
+
+  <div class="chrome">
+    <div class="brand"><span class="dot"></span><span>القسم الثاني</span></div>
+    <div>12 / 32</div>
+  </div>
+</section>
+
+
+<!-- ============================================ SLIDE 13 — HOW IT'S MADE: GAN ============================================ -->
+<section data-screen-label="13 كيف يُصنع — GAN">
+  <div class="stage-pad">
+    <div class="kicker">// كيف يُصنع</div>
+    <h2 class="head">المُزوِّر <span class="muted">ضدّ</span> المُحقِّق</h2>
+    <p class="body" style="margin-bottom: 50px; max-width: 1500px;">
+      هذه هي فكرة الـ <span class="accent">GAN</span> ببساطة: شبكتان عصبيتان، تتنافسان، إلى أن يخسر المحقّق.
+    </p>
+
+    <div class="grid-2" style="margin-top: 20px;">
+      <div class="card" style="border-color: rgba(124,58,237,0.4);">
+        <div class="kicker purple" style="margin-bottom: 16px;">// شبكة #1</div>
+        <h3 style="font-family: var(--display); font-size: 56px; margin: 0 0 16px; font-weight: 600;">المُزوِّر</h3>
+        <p class="body">يحاول إنتاج صورةٍ مقنعة. كلّما اكتشفه المُحقّق، يتعلّم من خطئه ويعيد المحاولة.</p>
+        <p style="font-family: var(--mono); color: #c4b5fd; font-size: 24px; margin-top: 24px; direction: ltr; text-align: left;">→ generates fake</p>
+      </div>
+      <div class="card" style="border-color: rgba(0,212,255,0.4);">
+        <div class="kicker" style="margin-bottom: 16px;">// شبكة #2</div>
+        <h3 style="font-family: var(--display); font-size: 56px; margin: 0 0 16px; font-weight: 600;">المُحقِّق</h3>
+        <p class="body">يحاول التمييز بين الحقيقي والمزيّف. كلّ مرّة يفلت منه شيء، يتعلّم ويتطوّر.</p>
+        <p style="font-family: var(--mono); color: var(--cyan); font-size: 24px; margin-top: 24px; direction: ltr; text-align: left;">→ detects fake</p>
+      </div>
+    </div>
+
+    <p class="lead" style="margin-top: 56px; text-align: center; max-width: 1500px; margin-left: auto; margin-right: auto;">
+      بعد <span class="accent">ملايين الجولات</span>… يصبح المُزوِّر أقوى من أيّ بشريّ.
+    </p>
+  </div>
+
+  <div class="chrome">
+    <div class="brand"><span class="dot"></span><span>القسم الثاني</span></div>
+    <div>13 / 32</div>
+  </div>
+</section>
+
+
+<!-- ============================================ SLIDE 14 — TYPES ============================================ -->
+<section data-screen-label="14 أنواع التزييف الأربعة">
+  <div class="stage-pad">
+    <div class="kicker">// أربعة أنواع</div>
+    <h2 class="head">كيف يأتيك التزييف؟</h2>
+
+    <div class="grid-4" style="margin-top: 40px; gap: 32px;">
+      <div class="card" style="padding: 40px 32px;">
+        <div class="num-tag">01 // FACE SWAP</div>
+        <h3 style="font-family: var(--display); font-size: 44px; margin: 16px 0; font-weight: 600;">تبديل الوجه</h3>
+        <p class="body" style="font-size: 26px;">يؤخذ وجه شخصٍ ويُلصق على جسدٍ آخر في فيديو موجود مسبقاً.</p>
+      </div>
+      <div class="card" style="padding: 40px 32px;">
+        <div class="num-tag">02 // LIP SYNC</div>
+        <h3 style="font-family: var(--display); font-size: 44px; margin: 16px 0; font-weight: 600;">مزامنة الشفاه</h3>
+        <p class="body" style="font-size: 26px;">فيديو حقيقي للشخص، لكن شفاهه تتحرّك بكلامٍ لم يقله أبداً.</p>
+      </div>
+      <div class="card" style="padding: 40px 32px;">
+        <div class="num-tag">03 // VOICE CLONE</div>
+        <h3 style="font-family: var(--display); font-size: 44px; margin: 16px 0; font-weight: 600;">استنساخ الصوت</h3>
+        <p class="body" style="font-size: 26px;">صوت الشخص يُستنسخ ليقول أيّ نصّ، بأيّ نبرة، بأيّ لغة.</p>
+      </div>
+      <div class="card" style="padding: 40px 32px; border-color: rgba(255,59,107,0.4);">
+        <div class="num-tag" style="color: #ff7a98;">04 // FULL GENERATION</div>
+        <h3 style="font-family: var(--display); font-size: 44px; margin: 16px 0; font-weight: 600;">توليد كامل</h3>
+        <p class="body" style="font-size: 26px;">شخص لا وجود له، فيديو لم يحدث أبداً، حدث لم يقع. كلّ شيءٍ من العدم.</p>
+      </div>
+    </div>
+
+    <p class="note" style="margin-top: 60px;">⚠️ النوع الرابع هو الأخطر، لأنّه يصعب على أدوات الكشف اكتشافه — فلا «أصل حقيقي» يمكن المقارنة معه.</p>
+  </div>
+
+  <div class="chrome">
+    <div class="brand"><span class="dot"></span><span>القسم الثاني</span></div>
+    <div>14 / 32</div>
+  </div>
+</section>
+
+
+<!-- ============================================ SLIDE 15 — THE FILTER IS YOU ============================================ -->
+<section data-screen-label="15 الفلتر الوحيد هو عقلك">
+  <div class="blob cyan" style="width: 800px; height: 800px; top: -300px; left: -200px; opacity: 0.3;"></div>
+  <div class="stage-pad vh-center">
+    <div class="kicker">// خلاصة هذا القسم</div>
+    <h1 class="display" style="font-size: 132px;">
+      الفلتر الوحيد <br/>
+      بين الحقيقة والكذب<br/>
+      أصبح: <span class="accent glow">عقلك أنت</span>.
+    </h1>
+  </div>
+
+  <div class="chrome">
+    <div class="brand"><span class="dot"></span><span>القسم الثاني</span></div>
+    <div>15 / 32</div>
+  </div>
+</section>
+
+
+<!-- ============================================ SLIDE 16 — SECTION 3: REAL CASES ============================================ -->
+<section data-screen-label="16 قسم — حالات صدمت العالم">
+  <div class="blob cyan" style="width: 700px; height: 700px; bottom: -200px; right: -200px; opacity: 0.4;"></div>
+  <div class="section-bleed">
+    <div class="num-mark">// 03</div>
+    <h1 class="section-title">
+      حالات حقيقية<br/>
+      <span class="accent glow">صدمت العالم.</span>
+    </h1>
+    <p class="lead muted" style="margin-top: 40px;">هذه ليست أمثلة افتراضية — كلّها حدثت فعلاً.</p>
+  </div>
+
+  <div class="chrome">
+    <div class="brand"><span class="dot"></span><span>القسم الثالث</span></div>
+    <div>16 / 32</div>
+  </div>
+</section>
+
+
+<!-- ============================================ SLIDE 17 — INTERNATIONAL CASES ============================================ -->
+<section data-screen-label="17 حالات عالمية شهيرة">
+  <div class="stage-pad">
+    <div class="kicker">// عالمياً</div>
+    <h2 class="head">حين خُدع <span class="accent">الملايين</span></h2>
+
+    <div class="grid-3" style="margin-top: 40px;">
+      <div class="card">
+        <div class="num-tag">2018 · USA</div>
+        <h3 style="font-size: 44px; font-family: var(--display); font-weight: 600; margin: 16px 0;">باراك أوباما</h3>
+        <p class="body" style="font-size: 26px;">
+          فيديو أنتجه الممثل جوردان بيل و BuzzFeed يظهر أوباما يقول كلاماً صادماً لم يقله أبداً. كان أوّل جرس إنذار عالمي.
+        </p>
+      </div>
+      <div class="card">
+        <div class="num-tag">2022 · UKRAINE</div>
+        <h3 style="font-size: 44px; font-family: var(--display); font-weight: 600; margin: 16px 0;">فولوديمير زيلينسكي</h3>
+        <p class="body" style="font-size: 26px;">
+          فيديو مزيّف انتشر يدّعي أنّ الرئيس الأوكراني يطلب من جنوده الاستسلام. انتشر عبر قناة تلفزيونية مخترقة.
+        </p>
+      </div>
+      <div class="card">
+        <div class="num-tag">2023 · VATICAN</div>
+        <h3 style="font-size: 44px; font-family: var(--display); font-weight: 600; margin: 16px 0;">البابا فرانسيس</h3>
+        <p class="body" style="font-size: 26px;">
+          صورة البابا بجاكيت أبيض فاخر — أنشأها شخص مجهول على Midjourney. صدّقها ملايين البشر حول العالم.
+        </p>
+      </div>
+      <div class="card">
+        <div class="num-tag">2023 · USA</div>
+        <h3 style="font-size: 44px; font-family: var(--display); font-weight: 600; margin: 16px 0;">توم هانكس</h3>
+        <p class="body" style="font-size: 26px;">
+          نشر تحذيراً علنياً: «إعلانٌ يستخدم صورتي وصوتي يروّج لمنتجٍ، وأنا لم أوقّع عليه». الإعلان كان مزيّفاً بالكامل.
+        </p>
+      </div>
+      <div class="card">
+        <div class="num-tag">2024 · GLOBAL</div>
+        <h3 style="font-size: 44px; font-family: var(--display); font-weight: 600; margin: 16px 0;">تايلور سويفت</h3>
+        <p class="body" style="font-size: 26px;">
+          صور مزيّفة غير لائقة انتشرت لعشرات الملايين من المشاهدات قبل أن تُحذف. أحدثت موجة تشريعات حول العالم.
+        </p>
+      </div>
+      <div class="card">
+        <div class="num-tag">2024 · HONG KONG</div>
+        <h3 style="font-size: 44px; font-family: var(--display); font-weight: 600; margin: 16px 0;">سرقة ٢٥ مليون $</h3>
+        <p class="body" style="font-size: 26px;">
+          موظف بنك حضر «اجتماع فيديو» مع مديره… كلّ من في الاجتماع كان مزيّفاً بالكامل. حوّل ٢٥ مليون دولار قبل اكتشاف الخدعة.
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <div class="chrome">
+    <div class="brand"><span class="dot"></span><span>القسم الثالث</span></div>
+    <div>17 / 32</div>
+  </div>
+</section>
+
+
+<!-- ============================================ SLIDE 18 — ARAB CASES INTRO ============================================ -->
+<section data-screen-label="18 حالات في العالم العربي — مدخل">
+  <div class="stage-pad vh-center">
+    <div class="kicker">// عربياً</div>
+    <h1 class="display">
+      هل تظنّ أنّ <span class="muted">الموضوع</span><br/>
+      <span class="accent glow">بعيد عنّا</span>؟
+    </h1>
+    <p class="lead" style="margin-top: 56px; max-width: 1500px;">
+      التزييف العميق في العالم العربي ليس مستقبلاً — بل حاضراً.
+      وقد طال السياسيين، المشاهير، رجال الدين، ومواطنين عاديين.
+    </p>
+  </div>
+
+  <div class="chrome">
+    <div class="brand"><span class="dot"></span><span>القسم الثالث</span></div>
+    <div>18 / 32</div>
+  </div>
+</section>
+
+
+<!-- ============================================ SLIDE 19 — ARAB CASES — CELEBRITIES & POLITICS ============================================ -->
+<section data-screen-label="19 شخصيات عربية موثّقة">
+  <div class="stage-pad">
+    <div class="kicker">// شخصيات عربية</div>
+    <h2 class="head">حالات <span class="accent">موثّقة إعلامياً</span></h2>
+
+    <div class="grid-2" style="margin-top: 40px;">
+      <div class="card">
+        <div class="num-tag">// مشاهير الفن</div>
+        <h3 style="font-size: 44px; font-family: var(--display); font-weight: 600; margin: 14px 0;">محمد رمضان وآخرون</h3>
+        <p class="body" style="font-size: 28px;">
+          مقاطع فيديو ومقاطع صوتية مفبركة لفنّانين مصريّين ولبنانيّين انتشرت على تيك توك بآلاف المشاهدات،
+          منها مقاطع مسيئة وأخرى ترويجيّة لمنتجات وهمية.
+        </p>
+      </div>
+      <div class="card">
+        <div class="num-tag">// السياسة الإقليمية</div>
+        <h3 style="font-size: 44px; font-family: var(--display); font-weight: 600; margin: 14px 0;">سياسيون لبنانيون وعراقيون</h3>
+        <p class="body" style="font-size: 28px;">
+          تسجيلات صوتية مولّدة نُشرت في فترات حسّاسة (انتخابات، أزمات) وتدّعي تصريحات لم تحدث.
+          بعضها انتشر قبل أن تُكذِّبه المصادر الرسمية بساعات.
+        </p>
+      </div>
+      <div class="card" style="border-color: rgba(255,59,107,0.4);">
+        <div class="num-tag" style="color: #ff7a98;">// رجال الدين</div>
+        <h3 style="font-size: 44px; font-family: var(--display); font-weight: 600; margin: 14px 0;">مشايخ ودعاة معروفون</h3>
+        <p class="body" style="font-size: 28px;">
+          مقاطع بأصوات مشابهة جداً لمشايخ كبار (الشعراوي رحمه الله، محمد حسان، وغيرهم) تنطق بفتاوى لم يقولوها.
+          الأخطر: تُنشر في مجموعات واتساب فيُصدّقها كبار السن دون تحقّق.
+        </p>
+      </div>
+      <div class="card" style="border-color: rgba(255,59,107,0.4);">
+        <div class="num-tag" style="color: #ff7a98;">// الابتزاز الشخصي</div>
+        <h3 style="font-size: 44px; font-family: var(--display); font-weight: 600; margin: 14px 0;">شابات وشباب عاديّون</h3>
+        <p class="body" style="font-size: 28px;">
+          الجرائم الأخطر لا تطال المشاهير. صور شخصية تُسرق من حسابات عادية، تُحوَّل إلى محتوى مسيء، ويُبتز صاحبها.
+          الضحايا في الغالب من النساء والقاصرين.
+        </p>
+      </div>
+    </div>
+
+    <p class="note" style="margin-top: 32px;">
+      ⚠️ ملاحظة لكَ كمحاضر: قبل ذكر أيّ اسمٍ على المسرح، عُد إلى المصدر الإخباري الأصلي وتأكّد من التفاصيل بنفسك. هذا تطبيقٌ عمليّ لِما ندعو إليه في المحاضرة نفسها.
+    </p>
+  </div>
+
+  <div class="chrome">
+    <div class="brand"><span class="dot"></span><span>القسم الثالث</span></div>
+    <div>19 / 32</div>
+  </div>
+</section>
+
+
+<!-- ============================================ SLIDE 20 — VICTIMS ARE EVERYDAY PEOPLE ============================================ -->
+<section data-screen-label="20 الضحية الحقيقية">
+  <div class="blob cyan" style="width: 700px; height: 700px; top: -200px; right: -200px; opacity: 0.25;"></div>
+  <div class="stage-pad vh-center">
+    <div class="kicker warn">// الحقيقة المُرّة</div>
+    <h1 class="display" style="font-size: 124px;">
+      الضحيّة الكبرى <br/>
+      ليست المشهور.<br/>
+      <span class="accent glow">الضحيّة هي أنت.</span>
+    </h1>
+    <p class="lead" style="margin-top: 56px; max-width: 1500px;">
+      المشاهير لديهم محامون، فِرق علاقات عامّة، ومنصّات للردّ.
+      أمّا الطالب أو الموظّف العاديّ — فلا أحد يدافع عنه إلا وعيه.
+    </p>
+  </div>
+
+  <div class="chrome">
+    <div class="brand"><span class="dot"></span><span>القسم الثالث</span></div>
+    <div>20 / 32</div>
+  </div>
+</section>
+
+
+<!-- ============================================ SLIDE 21 — SECTION 4: SHAM CASH ============================================ -->
+<section data-screen-label="21 قسم — احتيالات شام كاش">
+  <div class="blob purple" style="width: 700px; height: 700px; top: -200px; left: -200px; opacity: 0.4;"></div>
+  <div class="section-bleed">
+    <div class="num-mark">// 04</div>
+    <h1 class="section-title">
+      شام كاش<br/>
+      <span class="warn">والهندسة الاجتماعية.</span>
+    </h1>
+    <p class="lead muted" style="margin-top: 40px;">كيف يخترقك المحتالون من غير ما يلمسوا جهازك.</p>
+  </div>
+
+  <div class="chrome">
+    <div class="brand"><span class="dot"></span><span>القسم الرابع</span></div>
+    <div>21 / 32</div>
+  </div>
+</section>
+
+
+<!-- ============================================ SLIDE 22 — SOCIAL ENGINEERING DEFINITION ============================================ -->
+<section data-screen-label="22 تعريف الهندسة الاجتماعية">
+  <div class="stage-pad">
+    <div class="kicker">// تعريف</div>
+    <h2 class="head">الهندسة <span class="accent">الاجتماعية</span></h2>
+
+    <div class="grid-2" style="margin-top: 40px;">
+      <div>
+        <p class="lead" style="font-size: 56px; line-height: 1.3;">
+          فنّ <span class="warn">اختراق الإنسان</span>،<br/>
+          لا اختراق الجهاز.
+        </p>
+        <p class="body" style="margin-top: 32px;">
+          المحتال لا يحاول كسر كلمة المرور.
+          هو يقنعك أنت بأن تعطيها له <span class="accent">طوعاً</span>.
+        </p>
+      </div>
+      <div class="card">
+        <div class="num-tag" style="margin-bottom: 18px;">// الفرق</div>
+        <h4 style="font-family: var(--display); font-size: 38px; margin: 0 0 8px; font-weight: 600;">المخترق التقليدي</h4>
+        <p class="body" style="font-size: 26px;">يستخدم كوداً ليكسر النظام. يحتاج وقتاً طويلاً ومهارة عالية.</p>
+        <hr style="border: none; border-top: 1px solid var(--line); margin: 28px 0;" />
+        <h4 style="font-family: var(--display); font-size: 38px; margin: 0 0 8px; font-weight: 600;">المهندس الاجتماعي</h4>
+        <p class="body" style="font-size: 26px;">يستخدم الكلام ليكسرك أنت. يحتاج خمس دقائق ومهارة في الإقناع.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="chrome">
+    <div class="brand"><span class="dot"></span><span>القسم الرابع</span></div>
+    <div>22 / 32</div>
+  </div>
+</section>
+
+
+<!-- ============================================ SLIDE 23 — HOW SHAM CASH SCAM WORKS ============================================ -->
+<section data-screen-label="23 كيف يعمل محتال شام كاش">
+  <div class="stage-pad">
+    <div class="kicker warn">// تشريح عمليّة احتيال</div>
+    <h2 class="head">كيف <span class="warn">يصطادك</span>؟</h2>
+
+    <div style="margin-top: 40px; max-width: 1500px;">
+      <div class="pillar">
+        <div class="n" style="color: #ff7a98;">01</div>
+        <div>
+          <h4>حسابٌ بصورة «موظّف»</h4>
+          <p>اسم رسمي، شعار شام كاش، صورة لشخص مرتّب. يبدو رسمياً للوهلة الأولى — لكنّه حسابٌ جديدٌ بلا تاريخ.</p>
+        </div>
+      </div>
+      <div class="pillar">
+        <div class="n" style="color: #ff7a98;">02</div>
+        <div>
+          <h4>الطُّعم: «في مشكلة بحسابك» / «فزت بعرض»</h4>
+          <p>رسالةٌ تخلق <span class="warn">استعجالاً</span> أو <span class="warn">طمعاً</span>. كلاهما يُغلق العقل النقديّ.</p>
+        </div>
+      </div>
+      <div class="pillar">
+        <div class="n" style="color: #ff7a98;">03</div>
+        <div>
+          <h4>طلب «رمز التحقّق» للتأكيد</h4>
+          <p>«حتى نحلّ المشكلة، أرسل لنا الرمز اللي وصلك». هنا تنتهي القصّة. بمجرد أن ترسله — الحساب لم يعد لك.</p>
+        </div>
+      </div>
+      <div class="pillar">
+        <div class="n" style="color: #ff7a98;">04</div>
+        <div>
+          <h4>استخدام حسابك ضدّ أصدقائك</h4>
+          <p>المحتال الآن يكتب لكلّ معارفك من حسابك أنت: «حوّل لي ٥٠٠٠ ضرورة». بعضهم سيصدّق ويُحوّل.</p>
+        </div>
+      </div>
+    </div>
+
+    <p class="note" style="margin-top: 28px;">
+      📌 شام كاش — مثل أيّ مزوّد خدمة محترم — <span style="color: var(--cyan)">لا يطلب أبداً رمز التحقّق منك</span>. أيّ شخص يطلبه — محتال. نقطة.
+    </p>
+  </div>
+
+  <div class="chrome">
+    <div class="brand"><span class="dot"></span><span>القسم الرابع</span></div>
+    <div>23 / 32</div>
+  </div>
+</section>
+
+
+<!-- ============================================ SLIDE 24 — RED FLAGS ============================================ -->
+<section data-screen-label="24 العلامات الحمراء">
+  <div class="stage-pad">
+    <div class="kicker warn">// علامات الإنذار</div>
+    <h2 class="head">إذا شفت <span class="warn">واحدة</span>… توقّف.</h2>
+
+    <div class="grid-2" style="margin-top: 40px;">
+      <div>
+        <div class="flag">🚩 استعجال شديد: «خلال خمس دقائق وإلّا…»</div>
+        <div class="flag">🚩 طلب رمز التحقّق أو كلمة المرور</div>
+        <div class="flag">🚩 رابط مختصر غريب (bit.ly, t.co...)</div>
+        <div class="flag">🚩 حساب جديد بدون تاريخ منشور</div>
+      </div>
+      <div>
+        <div class="flag">🚩 عرضٌ «لا يُصدّق» (جائزة، تخفيض ٩٠٪…)</div>
+        <div class="flag">🚩 أخطاء إملائية أو لغة غير طبيعية</div>
+        <div class="flag">🚩 يطلب التواصل عبر تطبيق آخر فجأة</div>
+        <div class="flag">🚩 يضغط عليك ألّا تخبر أحداً</div>
+      </div>
+    </div>
+
+    <div class="card" style="margin-top: 50px; max-width: 1500px; border-color: var(--cyan);">
+      <h3 style="font-family: var(--display); font-size: 44px; margin: 0 0 12px; font-weight: 600;">
+        القاعدة العمليّة
+      </h3>
+      <p class="body" style="font-size: 30px;">
+        لو شفت <span class="warn">علامة واحدة</span> → توقّف وفكّر دقيقة.
+        لو شفت <span class="warn">اثنتين</span> → اقفل المحادثة فوراً.
+        لو شفت <span class="warn">ثلاث</span> → بلّغ عن الحساب وامسحه من حياتك.
+      </p>
+    </div>
+  </div>
+
+  <div class="chrome">
+    <div class="brand"><span class="dot"></span><span>القسم الرابع</span></div>
+    <div>24 / 32</div>
+  </div>
+</section>
+
+
+<!-- ============================================ SLIDE 25 — SECTION 5: HOW TO VERIFY ============================================ -->
+<section data-screen-label="25 قسم — كيف تتحقّق وتحمي نفسك">
+  <div class="blob cyan" style="width: 800px; height: 800px; top: 50%; right: -300px; transform: translateY(-50%); opacity: 0.4;"></div>
+  <div class="section-bleed">
+    <div class="num-mark">// 05</div>
+    <h1 class="section-title">
+      كيف <span class="accent glow">تتحقّق</span>؟<br/>
+      أدوات وقواعد.
+    </h1>
+    <p class="lead muted" style="margin-top: 40px;">الجزء الأهمّ من المحاضرة — لأنّه قابل للتنفيذ بعد ساعة من الآن.</p>
+  </div>
+
+  <div class="chrome">
+    <div class="brand"><span class="dot"></span><span>القسم الخامس</span></div>
+    <div>25 / 32</div>
+  </div>
+</section>
+
+
+<!-- ============================================ SLIDE 26 — DON'T TRUST, VERIFY ============================================ -->
+<section data-screen-label="26 لا تثق — تحقّق">
+  <div class="blob purple" style="width: 700px; height: 700px; bottom: -200px; left: -200px; opacity: 0.3;"></div>
+  <div class="stage-pad vh-center">
+    <div class="kicker">// المبدأ الأساسي</div>
+    <h1 class="display glow" style="font-size: 200px;">
+      <span class="muted">لا</span> تَثِق.<br/>
+      <span class="accent">تَحقَّق.</span>
+    </h1>
+    <p class="lead" style="margin-top: 56px; max-width: 1400px;">
+      أيّ معلومة — حتى لو جاءت من صديقٍ مقرّب، حتى لو بدت رسميّة —
+      اذهب إلى <span class="accent">المصدر الرسميّ بنفسك</span>.
+      هذه هي الخطوة الوحيدة التي تحميك.
+    </p>
+  </div>
+
+  <div class="chrome">
+    <div class="brand"><span class="dot"></span><span>القسم الخامس</span></div>
+    <div>26 / 32</div>
+  </div>
+</section>
+
+
+<!-- ============================================ SLIDE 27 — REVERSE IMAGE SEARCH ============================================ -->
+<section data-screen-label="27 البحث العكسي عن الصور">
+  <div class="stage-pad">
+    <div class="kicker">// أداة #1 — مجانية</div>
+    <h2 class="head">البحث <span class="accent">العكسي</span> عن الصور</h2>
+    <p class="body" style="margin-bottom: 40px; max-width: 1500px;">
+      ترفع الصورة، فيخبرك المحرّك أين ظهرت قبل ومتى. لو «صورة حصرية» موجودة على الإنترنت من سنوات — فهي ليست حصرية، وغالباً سياقها مختلف.
+    </p>
+
+    <div class="grid-3" style="margin-top: 30px;">
+      <div class="tool">
+        <h5>Google Lens</h5>
+        <p>الأقوى. ادخل من الموبايل أو ارفع صورة مباشرة.</p>
+        <div class="url">images.google.com</div>
+      </div>
+      <div class="tool">
+        <h5>TinEye</h5>
+        <p>متخصّص في إيجاد أصل الصورة وأقدم نسخة منها.</p>
+        <div class="url">tineye.com</div>
+      </div>
+      <div class="tool">
+        <h5>Yandex Images</h5>
+        <p>يكشف أحياناً ما تخفيه Google. ممتاز للوجوه.</p>
+        <div class="url">yandex.com/images</div>
+      </div>
+    </div>
+
+    <div class="card" style="margin-top: 40px; max-width: 1500px;">
+      <div class="num-tag">// طريقة الاستخدام بثلاث خطوات</div>
+      <p class="body" style="font-size: 28px; margin-top: 14px;">
+        ١) خذ لقطة شاشة للصورة المشكوك فيها &nbsp;←&nbsp;
+        ٢) ارفعها على Google Lens &nbsp;←&nbsp;
+        ٣) شاهد أوّل ظهور لها — هذا هو السياق الحقيقي.
+      </p>
+    </div>
+  </div>
+
+  <div class="chrome">
+    <div class="brand"><span class="dot"></span><span>القسم الخامس</span></div>
+    <div>27 / 32</div>
+  </div>
+</section>
+
+
+<!-- ============================================ SLIDE 28 — DEEPFAKE DETECTION TOOLS ============================================ -->
+<section data-screen-label="28 أدوات كشف التزييف العميق">
+  <div class="stage-pad">
+    <div class="kicker">// أداة #2</div>
+    <h2 class="head">مواقع <span class="accent">كشف</span> التزييف</h2>
+    <p class="body" style="margin-bottom: 40px; max-width: 1500px;">
+      لا توجد أداة مثالية ١٠٠٪، لكنّ هذه الأدوات معاً تعطيك مؤشّراً قوياً على ما إذا كان الفيديو/الصوت مولّداً بالذكاء الاصطناعي.
+    </p>
+
+    <div class="grid-2" style="margin-top: 30px;">
+      <div class="tool">
+        <h5>Deepware Scanner</h5>
+        <p>ارفع فيديو، يخبرك إن كان فيه تلاعب AI. مجاني، عربيّ الواجهة.</p>
+        <div class="url">deepware.ai</div>
+      </div>
+      <div class="tool">
+        <h5>Hive Moderation</h5>
+        <p>كاشف للصور والفيديوهات والصوت. واجهة سهلة وسريعة.</p>
+        <div class="url">hivemoderation.com/ai-generated-content-detection</div>
+      </div>
+      <div class="tool">
+        <h5>Sensity AI</h5>
+        <p>منصّة احترافية، تستخدمها وكالات الأنباء. نسخة تجريبية مجانية.</p>
+        <div class="url">sensity.ai</div>
+      </div>
+      <div class="tool">
+        <h5>Intel FakeCatcher</h5>
+        <p>يحلّل تدفّق الدم في الوجه (لا يمكن تزييفه). دقّة ٩٦٪.</p>
+        <div class="url">intel.com/fakecatcher</div>
+      </div>
+      <div class="tool">
+        <h5>AI or Not</h5>
+        <p>للصور الثابتة. مجاني للاستخدام الفردي.</p>
+        <div class="url">aiornot.com</div>
+      </div>
+      <div class="tool">
+        <h5>InVID Verification Plugin</h5>
+        <p>إضافة متصفّح من الاتحاد الأوروبي للصحفيين. تحلّل الفيديو إطاراً بإطار.</p>
+        <div class="url">invid-project.eu</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="chrome">
+    <div class="brand"><span class="dot"></span><span>القسم الخامس</span></div>
+    <div>28 / 32</div>
+  </div>
+</section>
+
+
+<!-- ============================================ SLIDE 29 — SOURCE VERIFICATION ============================================ -->
+<section data-screen-label="29 التحقّق من المصدر">
+  <div class="stage-pad">
+    <div class="kicker">// أداة #3 — عقلك</div>
+    <h2 class="head">قبل أيّ أداة، <span class="accent">اسأل نفسك</span>:</h2>
+
+    <div style="margin-top: 50px; max-width: 1500px;">
+      <ul class="tech-list">
+        <li>هل الحساب الناشر موثّق (علامة زرقاء حقيقية)؟</li>
+        <li>كم عمر الحساب؟ ما تاريخ منشوراته السابقة؟</li>
+        <li>هل المعلومة منشورة على المصدر الرسمي للجهة المعنيّة؟</li>
+        <li>هل وكالات الأنباء الكبيرة (رويترز، AFP، الجزيرة) ذكرتها؟</li>
+        <li>هل يوجد فيديو/صورة بزاوية ثانية للحادثة من حسابٍ آخر؟</li>
+        <li>هل التاريخ والمكان منطقيّان؟ هل الطقس في الفيديو يطابق الواقع؟</li>
+      </ul>
+    </div>
+
+    <p class="note" style="margin-top: 40px;">
+      🕐 خمس دقائق من البحث الذاتيّ توفّر عليك سنوات من الندم على إعادة نشر معلومةٍ مزيّفة.
+    </p>
+  </div>
+
+  <div class="chrome">
+    <div class="brand"><span class="dot"></span><span>القسم الخامس</span></div>
+    <div>29 / 32</div>
+  </div>
+</section>
+
+
+<!-- ============================================ SLIDE 30 — THE 5 GOLDEN RULES ============================================ -->
+<section data-screen-label="30 القواعد الذهبية الخمس">
+  <div class="blob cyan" style="width: 600px; height: 600px; top: -200px; right: -200px; opacity: 0.3;"></div>
+  <div class="stage-pad">
+    <div class="kicker">// خلاصة عمليّة</div>
+    <h2 class="head">القواعد <span class="accent">الذهبيّة</span> الخمس</h2>
+
+    <div class="rules-grid" style="margin-top: 60px;">
+      <div class="rule">
+        <div class="rn">RULE / 01</div>
+        <h6>لا تشارك<br/>قبل أن تتحقّق.</h6>
+        <p>الانتشار مسؤوليّة. كلّ مشاركة دون تحقّق = شراكة في الكذب.</p>
+      </div>
+      <div class="rule">
+        <div class="rn">RULE / 02</div>
+        <h6>شُكّ بكلّ شيء<br/>مستعجل.</h6>
+        <p>الاستعجال أداة المحتال الأولى. لا قرار خلال خمس دقائق.</p>
+      </div>
+      <div class="rule">
+        <div class="rn">RULE / 03</div>
+        <h6>المصدر الرسميّ<br/>فقط.</h6>
+        <p>اذهب بنفسك إلى الموقع/الحساب الرسميّ. لا تكتفِ بصورة لقطة شاشة.</p>
+      </div>
+      <div class="rule">
+        <div class="rn">RULE / 04</div>
+        <h6>ابحث بالصورة<br/>عكسياً.</h6>
+        <p>دقيقة واحدة على Google Lens تكشف الفبركة في أغلب الحالات.</p>
+      </div>
+      <div class="rule">
+        <div class="rn">RULE / 05</div>
+        <h6>لو محتار،<br/>لا تشارك.</h6>
+        <p>الصمت أفضل من نشر كذبة. عند الشكّ — لا.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="chrome">
+    <div class="brand"><span class="dot"></span><span>الخلاصة</span></div>
+    <div>30 / 32</div>
+  </div>
+</section>
+
+
+<!-- ============================================ SLIDE 31 — CALL TO ACTION ============================================ -->
+<section data-screen-label="31 سؤال للجمهور">
+  <div class="stage-pad vh-center">
+    <div class="kicker">// لحظة تأمّل</div>
+    <h1 class="display" style="font-size: 124px;">
+      ما أوّل شيء<br/>
+      ستفعله <span class="accent glow">اليوم</span><br/>
+      حين تعود إلى البيت؟
+    </h1>
+    <p class="lead" style="margin-top: 56px; max-width: 1400px;">
+      تفعيل التحقّق بخطوتين على حساباتك؟
+      تعليم والديك علامات الاحتيال؟
+      تجريب Google Lens على آخر صورة شككت بها؟
+      <br/><br/>
+      <span class="accent">التغيير يبدأ بقرار صغير.</span>
+    </p>
+  </div>
+
+  <div class="chrome">
+    <div class="brand"><span class="dot"></span><span>الخلاصة</span></div>
+    <div>31 / 32</div>
+  </div>
+</section>
+
+
+<!-- ============================================ SLIDE 32 — THANKS / Q&A ============================================ -->
+<section data-screen-label="32 شكراً وأسئلة" class="title-slide">
+  <div class="blob cyan" style="width: 700px; height: 700px; top: -200px; left: -200px;"></div>
+  <div class="blob purple" style="width: 700px; height: 700px; bottom: -200px; right: -200px;"></div>
+  <div class="scanlines"></div>
+
+  <div class="stage-pad vh-center">
+    <div class="kicker">// نهاية المحاضرة</div>
+    <h1 class="display glow">
+      شكراً<br/>
+      <span class="accent">لإصغائكم.</span>
+    </h1>
+    <h3 class="sub" style="margin-top: 56px;">
+      الأسئلة والنقاش <span class="muted">·</span> Q&amp;A
+    </h3>
+
+    <div style="margin-top: 80px; display: flex; gap: 16px; flex-wrap: wrap;">
+      <span class="chip">DON'T TRUST · VERIFY</span>
+      <span class="chip purple">شارِكْ هذه القواعد مع عائلتك</span>
+    </div>
+
+    <p class="body muted" style="margin-top: 60px; font-family: var(--mono); font-size: 22px;">
+      <span class="cursor"></span>// محاضرة: لا تُصدّق كل ما تراه — الأمن الرقمي في عصر التزييف العميق
+    </p>
+  </div>
+
+  <div class="chrome">
+    <div class="brand"><span class="dot"></span><span>محاضرة التزييف العميق</span></div>
+    <div>32 / 32</div>
+  </div>
+</section>
+
+</deck-stage>
+
+<script src="image-slot.js"></script>
+<script src="deck-stage.js"></script>
+
+</body>
+</html>
